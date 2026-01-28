@@ -1,0 +1,28 @@
+body{
+    background-color: bisque;
+}
+.header{
+    display:flex;
+    justify-content: space-between;
+    
+    
+}
+.all{
+    display: flex;
+    width: 800px;
+    text-align: center;
+
+}
+.c{
+  border-left: solid 2px green;
+  padding: 12px;  
+  
+}
+@media only screen and(min-width:600px){
+    .header{display:flex;justify-content:space-between;}
+    .c{border-left: solid; padding:12px}
+    .all{display:flex ;}
+
+}
+    
+

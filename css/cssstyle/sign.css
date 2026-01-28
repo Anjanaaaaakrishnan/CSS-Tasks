@@ -1,0 +1,41 @@
+body{
+    margin: 100px 200px;
+    background-color:lightblue;
+    
+}
+.tb h2{
+    color:blueviolet;
+    text-align: center;
+}
+.tb button{
+    color: blueviolet;
+}
+.login {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.tb{
+    
+    background-color:white;
+     padding-left: 80px;
+    
+    margin-left:250px;
+    
+}
+.b1{
+color: blue;
+
+}
+.tb button{
+    background-color:blueviolet;
+    color: aliceblue;
+    
+}
+.tb select{
+    width: 190px;
+}
+
+    
+    
+

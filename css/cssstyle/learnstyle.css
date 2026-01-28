@@ -1,0 +1,59 @@
+body{
+    background-color:white;
+}
+.main{
+    background-color: lightblue;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.two{
+    padding: 4px;
+}
+.two a{
+    text-decoration: none;
+}
+.first{
+    text-align: center;
+}
+.second{
+    background-color: lightblue;
+    text-align: center;
+    margin-left: 400px;
+    margin-right:400px ;
+}
+.last{
+    text-align: left;
+    font-size: small;
+}
+.second h3{
+    text-align: left;
+    color: darkviolet;
+}
+.second button{
+    background-color: blue;
+}
+.second h4{
+    text-align: right;
+    color:red;
+}
+    .b1{
+        background-color: blue;
+        border-radius: 10px;
+        
+        margin-right: 20px;
+        margin-left: 820px;
+        
+    }
+    .b2{
+        background-color:red;
+        border-radius: 10px;
+
+    }
+    button{
+        
+        width:150px;
+    }
+    
+
+

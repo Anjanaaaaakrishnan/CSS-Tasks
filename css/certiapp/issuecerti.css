@@ -1,0 +1,29 @@
+body{
+    background-color:white
+}
+.main{
+    background-color: whitesmoke;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.two{
+    padding: 4px;
+    text-decoration: none;
+}
+.p h3{
+    text-align: center;
+}
+.first{
+    margin-top: 100px;
+    margin-left: 400px;
+    align-items: center;
+    background-color:whitesmoke;
+    width: 400px;
+}
+.first button{
+    background-color:deepskyblue;
+}
+.two button{
+    background-color: blue;
+}

@@ -1,0 +1,19 @@
+.main {
+    display: flex;
+     
+            justify-content: end;
+            align-items: center;
+            background-color: beige;
+
+}
+
+
+.tb{
+    background-color:white;
+     padding-left: 100px;
+    margin-top: 150px;
+    margin-left:400px;
+}
+.main button{
+    background-color: blue;
+}

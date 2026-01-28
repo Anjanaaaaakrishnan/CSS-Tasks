@@ -1,0 +1,22 @@
+body{
+    background-color: black;
+}
+h1{
+    color: aliceblue;
+    text-align: center;
+    text-decoration: solid;
+    padding-top: 30px;
+}
+h2{
+    color:aqua;
+    text-decoration:wavy;
+    text-align: center;
+    padding:2px;
+    margin: 10px;
+
+}
+.one{
+    padding-top: 100px;
+}
+
+

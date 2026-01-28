@@ -1,0 +1,28 @@
+.nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: beige;
+
+        }
+
+        .navbar a {
+            text-decoration: none;
+            padding: 4px;
+        }
+        .new{
+            background-color:lightblue;
+        }
+        .b1{
+            background-color:blueviolet;
+        border-radius: 20px;
+        
+        
+        }
+    
+        .new{
+            align-items: center;
+        }
+            
+        
+    

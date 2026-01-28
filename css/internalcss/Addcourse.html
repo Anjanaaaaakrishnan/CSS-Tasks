@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Course</title>
+    <style>
+
+        .navbar {
+            
+            padding: 4px;
+        }
+        .navbar a{
+            text-decoration: none;
+        }
+        .nav{
+            background-color: lightblue;
+            display: flex;
+            align-items:center;
+            justify-content: space-between;
+            
+        }
+        .tb{
+            background-color: cornflowerblue;
+        }
+        .tb h1{
+            align-items: center;
+        }
+        .add{
+            display: flex;
+            background: blue;
+            align-items: center;
+        }
+        button{
+            background-color: blue;
+            color: aliceblue;
+            width: 200px;
+            border-radius: 5px;
+        
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="nav">
+
+
+        <div class="nes"><img src="./kbbba.jpeg" alt="" height="30px"></div>
+        <div class="navbar"><a href="">home</a>
+            <a href="">Courses</a>
+            <a href="">Contact Us</a>
+            <a href="">Add Course</a>
+            <a href="">Logout</a>
+        </div></div>
+</body>
+<body bgcolor="e6ccff">
+    <center>
+        <br>
+        <form>
+            <div>
+                <table cellpadding="6px" bgcolor="white" height="300px" width="400px" class="tb">
+                    <tr>
+                        <td>
+                            <th><h1>AddCourse</h1>
+                        </td>
+                    </tr>
+
+                    <tr>
+            <th>Course Name:</th>
+            <td><input type="text" placeholder="type the course name" required></td>
+        </tr>
+        <tr>
+            <th>Course ID:</th>
+            <td><input type="text" placeholder="Enter the course id" required></td>
+        </tr>
+        <tr>
+            <th>
+                Course Type:
+            </th>
+            <td>
+                <select required>
+                    <option><value="course1" selected>Course1</value></option>
+                     <option><value="course2">Course2</value></option>
+                  <option><value="course3">Course3</value></option>
+              </select>
+            </td>
+        </tr>
+        <tr>
+            <th>Description:</th>
+            <td><textarea rows="10" cols="25" placeholder ="enter the detailed descrption" required></textarea></td>
+        </tr>
+        <tr>
+            <th>Price:</th>
+            <td>
+                <select required>
+                <option><value="500">5000</value></option>
+                <option><value="500">6000</value></option>
+                <option><value="500">7000</value></option>
+                
+                </select>
+            </td>
+        </tr>
+        
+        
+        <th>
+        <tr>
+            <td>
+                <button>Add course</button></td>
+            
+            
+        </tr>
+        </table>
+</html>

@@ -1,0 +1,41 @@
+.main{
+    border: solid 2px black;
+    height: 300px;
+    width:300px;
+}
+.one{
+    background-color: blue;
+    height: 60px;
+    width: 60px;
+    position:static;
+    
+}
+.two{
+    background-color: red;
+    height: 60px;
+    width: 60px;
+    position: relative;
+    margin-top: 20px;
+}
+.three{
+    background-color: green;
+    height: 60px;
+    width: 60px;
+    
+    
+}
+.four{
+    background-color:black;
+    height: 60px;
+    width: 60px;
+    position: fixed;
+    margin-top: 20px;
+    
+}
+.last{
+    position: sticky;
+    background-color:cadetblue;
+    top: 20px;
+    
+}
+

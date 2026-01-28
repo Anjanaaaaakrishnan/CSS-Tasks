@@ -1,0 +1,33 @@
+.navbar {
+            
+            padding: 4px;
+        }
+        .navbar a{
+            text-decoration: none;
+        }
+        .nav{
+            background-color: lightblue;
+            display: flex;
+            align-items:center;
+            justify-content: space-between;
+            
+        }
+        .tb{
+            background-color:lightblue;
+        }
+        .tb h1{
+            align-items: center;
+        }
+        .add{
+            display: flex;
+            background: blue;
+            align-items: center;
+        }
+        button{
+            background-color: blue;
+            color: aliceblue;
+            width: 200px;
+            border-radius: 5px;
+        
+
+        }

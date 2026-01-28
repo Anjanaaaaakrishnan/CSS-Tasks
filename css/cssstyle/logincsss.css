@@ -1,0 +1,39 @@
+body {
+    margin: 300px;
+    background-color:lightsteelblue;
+    margin: 100px 200px;
+}
+.tb{
+    background-color: white;
+    margin-left: 300px;
+    
+    padding: 20px 30px;
+}
+
+.tb h1 {
+    text-align: center;
+    color:blueviolet;
+}
+
+.tb h5 {
+    text-align: center;
+}
+
+.login {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    
+}
+.login h5{
+    color:blueviolet;
+    align-items: end;
+}
+
+.tb input {
+    width: 200px;
+}
+.login button{
+    background-color:blueviolet;
+}
